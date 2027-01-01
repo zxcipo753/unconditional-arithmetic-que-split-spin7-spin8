@@ -1,0 +1,18 @@
+{
+  "title": "Unconditional Arithmetic Quantum Unique Ergodicity for Spherical Cusp Forms on Split Spin_7 and Spin_8",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "1.0.0",
+  "publication_date": "2027-01-01",
+  "creators": [
+    {"name": "Peng, Qian", "orcid": "0009-0009-2486-2485"},
+    {"name": "Wu, Peiwei", "orcid": "0009-0008-3096-1669"}
+  ],
+  "contributors": [
+    {"name": "Peng, Qian", "type": "ContactPerson", "orcid": "0009-0009-2486-2485"}
+  ],
+  "description": "We prove arithmetic quantum unique ergodicity for full-level spherical cusp forms on the split groups Spin(7) and Spin(8), including sequences approaching any spectral wall. The forms are normalized joint eigenfunctions of the invariant differential operators and the unramified Spin Hecke algebras. As the Laplace eigenvalue tends to infinity, their position measures converge to invariant probability. The result requires no local Ramanujan bounds, restrictions on Satake parameters or exclusions of cuspidal packets. We control escape of mass by projecting Hecke relations onto successive levels of the unipotent radical of a rational parabolic. Orthogonal incidence estimates and triality supply the bounds at the first levels. A comparison of two moments over a finite set of Hecke operators excludes proper reductive stabilizers. We retain the arithmetic equations under conditioning on leaf measures and use even Hecke rows to detect short lattice vectors near the kernel of a diagonal generator. Counting the resulting rational subspaces gives unipotent invariance and permits measure classification. We also give a conditional reduction in arbitrary split types B and D and exhibit local examples that limit its extension.",
+  "keywords": ["arithmetic quantum unique ergodicity", "spherical cusp forms", "split spin groups", "Hecke operators", "measure rigidity"]
+}
